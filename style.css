@@ -1,0 +1,188 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: rgb(41, 41, 54);
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    animation: desaparecerAparecer 3s forwards;
+    overflow-x: hidden;
+}
+
+@keyframes desaparecerAparecer {
+    0% { opacity: 0; }
+    40% { opacity: 0; }
+    60% { opacity: 1; }
+    100% { opacity: 1; }
+}
+
+
+.container {
+    width: 100%;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+
+.inicio {
+    text-align: center;
+    width: 100%;
+}
+
+.inicio img {
+    width: 160px;
+    height: 160px;
+    border-radius: 50%;
+    margin-top: 40px;
+    transition: transform 0.5s;
+    object-fit: cover;
+}
+
+.inicio img:hover {
+    transform: scale(1.1);
+}
+
+.inicio h1 {
+    color: white;
+    font-size: clamp(28px, 5vw, 40px);
+    margin-top: 20px;
+}
+
+.inicio h2 {
+    color: #4a90e2;
+    font-size: clamp(20px, 4vw, 34px);
+    margin-top: 10px;
+}
+
+
+.text p, .about-text p {
+    text-align: center;
+    color: #ccc;
+    font-size: 1.1rem;
+    line-height: 1.6;
+    max-width: 800px;
+    margin-top: 25px;
+}
+
+
+.habilidades, .about, .contacto {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: 100px;
+    width: 100%;
+}
+
+.habilidades p, .about p, .contacto p {
+    border: 3px solid blue;
+    width: 20px;
+    height: 0;
+    margin-right: 15px;
+}
+
+.habilidades h1, .about h1, .contacto h1 {
+    color: white;
+    font-size: 28px;
+}
+
+
+.minhas-habilidades {
+    background: rgba(255, 255, 255, 0.05);
+    width: 100%;
+    max-width: 450px;
+    border-radius: 20px;
+    padding: 25px;
+    margin-top: 30px;
+    text-align: center;
+}
+
+.habilidade1 {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 10px;
+}
+
+.habilidade1 p {
+    color: #4a90e2;
+    background: rgba(255, 255, 255, 0.1);
+    padding: 10px;
+    border-radius: 50%;
+    font-weight: bold;
+}
+
+.habilidade1 h1 {
+    color: white;
+    font-size: 22px;
+}
+
+.minhas-habilidades > p {
+    color: #aaa;
+    font-size: 0.9rem;
+}
+
+.contacte-link {
+    display: flex;
+    align-items: center;
+    background: rgba(255, 255, 255, 0.05);
+    padding: 15px 25px;
+    width: 100%;
+    max-width: 300px;
+    border-radius: 15px;
+    margin-top: 20px;
+    transition: all 0.3s;
+}
+
+.contacte-link:hover {
+    background: rgba(255, 255, 255, 0.15);
+}
+
+.contacte-link img {
+    width: 35px;
+    height: 35px;
+    margin-right: 15px;
+}
+
+.contacte-link a {
+    text-decoration: none;
+    color: white;
+    font-size: 18px;
+}
+
+.alerta h1 {
+    color: white;
+    text-align: center;
+    margin-top: 100px;
+    font-size: clamp(22px, 4vw, 32px);
+}
+
+.inicio p{
+    color: blue;
+    border: 2px solid #ccc;
+    border-radius: 50px;
+    padding: 10px 30px;
+    margin-top: 20px;
+    display: inline-block;
+
+}
+
+.p {
+    color: #777;
+    text-align: center;
+    margin-top: 80px;
+    padding-bottom: 40px;
+}
+
+@media (min-width: 768px) {
+    .contact-container {
+        flex-direction: row;
+        gap: 20px;
+    }
+}
